@@ -2224,13 +2224,13 @@
     "url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/foliday.js"
   },
   "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/freshippo.js": {
-    "bytes": 2846,
+    "bytes": 2852,
     "cache_file": "806c7be05c2b8c0a7b0dd2b302ca6eab3f9f080a6b143120d00c052014108cbd.js",
-    "checked_at": "2026-11-27T03:41:19+00:00",
+    "checked_at": "2026-12-01T09:59:52+00:00",
     "content_type": "text/plain; charset=utf-8",
     "delivery_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/freshippo.js",
     "dynamic_code": false,
-    "etag": "\"488252f0fabd8bafb1feb09e4248d8381c6729d0a276ccc5ef7f24c85c07cf18\"",
+    "etag": "\"ec2b31b6d217463cc65e00ee7c53efc404eab66d0faf4fd500d2c7859ae13440\"",
     "final_url": "https://raw.githubusercontent.com/zirawell/R-Store/main/Res/Scripts/AntiAd/freshippo.js",
     "kind": "script",
     "ok": true,
@@ -2240,7 +2240,7 @@
       "$response"
     ],
     "runtime_fetch": false,
-    "sha256": "ac80d562be6f1892c831824c85eb06f2a44521c8a7e240bdac44ec01e736906c",
+    "sha256": "97dad0a100688bb0cfa6cadec714e4962b5232e6cbbf75eab70d282318d17dee",
     "source_lines": [
       2131
     ],
