@@ -1863,9 +1863,9 @@
       "source": 4
     },
     "彩云天气": {
-      "kept": 3,
-      "represented": 3,
-      "source": 3
+      "kept": 2,
+      "represented": 2,
+      "source": 2
     },
     "得物": {
       "kept": 2,
@@ -3623,10 +3623,10 @@
     },
     "URL拦截/重定向": {
       "duplicate": 4,
-      "kept": 1326,
+      "kept": 1325,
       "quarantined": 17,
-      "represented": 1330,
-      "source": 1347
+      "represented": 1329,
+      "source": 1346
     },
     "信息流/推荐": {
       "kept": 115,

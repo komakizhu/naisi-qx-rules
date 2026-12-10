@@ -1,23 +1,23 @@
 {
   "cats": {
     "branch": "main",
-    "bytes": 8870149,
-    "commit": "91a7e31ab6b6114073d69ed3620bd43b977fab8f",
-    "commit_date": "2026-12-07T18:08:43Z",
+    "bytes": 8949895,
+    "commit": "00ac92da1f4b25bb3efea37d6c0db864c0bd6b8e",
+    "commit_date": "2026-12-10T02:07:30Z",
     "content_type": "text/plain; charset=utf-8",
-    "etag": "\"70ac90ee847e2b18e66be83423de227675c9b9ff83ef3dbf5b9a4e4dcad11cb2\"",
-    "final_url": "https://raw.githubusercontent.com/Cats-Team/AdRules/91a7e31ab6b6114073d69ed3620bd43b977fab8f/qx.conf",
+    "etag": "\"6e79589575e00724b4edc2b220e239fafb494c5a6f4993b9f684301b9ae346da\"",
+    "final_url": "https://raw.githubusercontent.com/Cats-Team/AdRules/00ac92da1f4b25bb3efea37d6c0db864c0bd6b8e/qx.conf",
     "path": "qx.conf",
     "repo": "Cats-Team/AdRules",
-    "sha256": "e6e8de5671a25bb21c4673a7a0996e8f0e44ec1f899582a647aace8d903cc87f",
+    "sha256": "5da154fd0c897f898ffed117cf7636da614b39e54d7ded8d0883d8a27aab137b",
     "status": 200,
     "tracking_url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/qx.conf",
-    "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/91a7e31ab6b6114073d69ed3620bd43b977fab8f/qx.conf"
+    "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/00ac92da1f4b25bb3efea37d6c0db864c0bd6b8e/qx.conf"
   },
   "files": {
-    "cats-qx.conf": "e6e8de5671a25bb21c4673a7a0996e8f0e44ec1f899582a647aace8d903cc87f",
+    "cats-qx.conf": "5da154fd0c897f898ffed117cf7636da614b39e54d7ded8d0883d8a27aab137b",
     "naisi-LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
-    "naisi-original.snippet": "199c590a6cfa54b7f68b8468fb10bad7168bbd4499fe70e0bb64544429a5e34a",
+    "naisi-original.snippet": "0ef00921daa54903da75783d0b697f6287819606414b1f2b309006bc11a7a8c0",
     "qx-import-rewrite.snippet": "2bd238342baaa08def2845b9c978868492ec947450bc0f2df3e67214d60ec3d3",
     "qx-resource-parser.js": "6b6dbdcdd77c7327e8a7d56e2ff8fd1177bd8b2eafb7c88b435dd61f2d2a4863",
     "qx-rewrite.md": "ac0c0684f850ee6d82bf3b065f79b9c8134935afe58682ee606d496528492f45",
@@ -26,18 +26,18 @@
   },
   "naisi": {
     "branch": "main",
-    "bytes": 356981,
-    "commit": "334390b79f16ca8d11c0086128190acfdec4838c",
-    "commit_date": "2026-12-08T01:58:44Z",
+    "bytes": 356851,
+    "commit": "3e778e676b8850862f4dd6501f0931e2ab3dc5b5",
+    "commit_date": "2026-12-09T14:05:59Z",
     "content_type": "text/plain; charset=utf-8",
-    "etag": "\"8d1f6c7cb1686f98eadbd09425df3aca14c8704ff6585f4aef25baad76f05e3e\"",
-    "final_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/QuantumultX/rewrite/rewrite.snippet",
+    "etag": "\"7af0f6ccbbcf04388522d326cf0a795b6372d934edc95efaffef235002d504fe\"",
+    "final_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/3e778e676b8850862f4dd6501f0931e2ab3dc5b5/QuantumultX/rewrite/rewrite.snippet",
     "path": "QuantumultX/rewrite/rewrite.snippet",
     "repo": "fmz200/wool_scripts",
-    "sha256": "199c590a6cfa54b7f68b8468fb10bad7168bbd4499fe70e0bb64544429a5e34a",
+    "sha256": "0ef00921daa54903da75783d0b697f6287819606414b1f2b309006bc11a7a8c0",
     "status": 200,
     "tracking_url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/QuantumultX/rewrite/rewrite.snippet",
-    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/334390b79f16ca8d11c0086128190acfdec4838c/QuantumultX/rewrite/rewrite.snippet"
+    "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/3e778e676b8850862f4dd6501f0931e2ab3dc5b5/QuantumultX/rewrite/rewrite.snippet"
   },
   "qx": {
     "commit": "af6fb594233ec4a3ec6d4ccb3601e9c36b75ea2d",
