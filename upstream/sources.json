@@ -1,21 +1,21 @@
 {
   "cats": {
     "branch": "main",
-    "bytes": 8960948,
-    "commit": "0c33f4047783e74180f6462df404d4db5cb2faae",
-    "commit_date": "2026-12-10T21:47:08Z",
+    "bytes": 8980529,
+    "commit": "d280f48f7dbb97d7ef25bbe99f1cced466c1f73b",
+    "commit_date": "2026-12-12T09:03:09Z",
     "content_type": "text/plain; charset=utf-8",
-    "etag": "\"daeef8522d83af430cdf393bcf6275d0c8a0f30bfc65963ba67cb3acd9484c22\"",
-    "final_url": "https://raw.githubusercontent.com/Cats-Team/AdRules/0c33f4047783e74180f6462df404d4db5cb2faae/qx.conf",
+    "etag": "\"2065b3d7acb46361270e1a1537e2c58a8e1e3dd38fdd518e34da7162a022bda7\"",
+    "final_url": "https://raw.githubusercontent.com/Cats-Team/AdRules/d280f48f7dbb97d7ef25bbe99f1cced466c1f73b/qx.conf",
     "path": "qx.conf",
     "repo": "Cats-Team/AdRules",
-    "sha256": "75eaf258ad92247e4d88f6ad3a34e9a5d72de1e15610467c698fce24b44a3ea6",
+    "sha256": "f16b80892117523ddf97266a348f2a9f45e8e579ecd81367891578fdf489c06b",
     "status": 200,
     "tracking_url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/qx.conf",
-    "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/0c33f4047783e74180f6462df404d4db5cb2faae/qx.conf"
+    "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/d280f48f7dbb97d7ef25bbe99f1cced466c1f73b/qx.conf"
   },
   "files": {
-    "cats-qx.conf": "75eaf258ad92247e4d88f6ad3a34e9a5d72de1e15610467c698fce24b44a3ea6",
+    "cats-qx.conf": "f16b80892117523ddf97266a348f2a9f45e8e579ecd81367891578fdf489c06b",
     "naisi-LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
     "naisi-original.snippet": "0ef00921daa54903da75783d0b697f6287819606414b1f2b309006bc11a7a8c0",
     "qx-import-rewrite.snippet": "2bd238342baaa08def2845b9c978868492ec947450bc0f2df3e67214d60ec3d3",
