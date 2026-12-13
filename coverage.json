@@ -413,8 +413,8 @@
       "source": 1
     },
     "Talkatone": {
-      "duplicate": 5,
-      "kept": 30,
+      "duplicate": 7,
+      "kept": 28,
       "represented": 35,
       "source": 35
     },
@@ -530,6 +530,11 @@
       "kept": 5,
       "represented": 5,
       "source": 5
+    },
+    "X(Twitter)网页版去广告": {
+      "kept": 1,
+      "represented": 1,
+      "source": 1
     },
     "YY直播平台": {
       "kept": 1,
@@ -1822,8 +1827,7 @@
       "source": 3
     },
     "广告联盟": {
-      "duplicate": 3,
-      "kept": 387,
+      "kept": 390,
       "represented": 390,
       "source": 390
     },
@@ -1881,6 +1885,11 @@
       "kept": 1,
       "represented": 1,
       "source": 1
+    },
+    "微博去广告&净化": {
+      "kept": 63,
+      "represented": 63,
+      "source": 63
     },
     "微店": {
       "kept": 1,
@@ -2328,7 +2337,8 @@
       "source": 1
     },
     "歪麦霸王餐": {
-      "kept": 2,
+      "duplicate": 1,
+      "kept": 1,
       "represented": 2,
       "source": 2
     },
@@ -3616,47 +3626,47 @@
   },
   "features": {
     "JSONJQ": {
-      "kept": 31,
+      "kept": 32,
       "merged": 1,
-      "represented": 32,
-      "source": 32
+      "represented": 33,
+      "source": 33
     },
     "URL拦截/重定向": {
       "duplicate": 4,
-      "kept": 1325,
+      "kept": 1339,
       "quarantined": 17,
-      "represented": 1329,
-      "source": 1346
+      "represented": 1343,
+      "source": 1360
     },
     "信息流/推荐": {
-      "kept": 115,
+      "kept": 117,
       "quarantined": 3,
-      "represented": 115,
-      "source": 118
+      "represented": 117,
+      "source": 120
     },
     "域名/IP拦截": {
       "duplicate": 92,
-      "kept": 2666,
+      "kept": 2694,
       "quarantined": 2,
-      "represented": 2758,
-      "source": 2760
+      "represented": 2786,
+      "source": 2788
     },
     "开屏": {
-      "kept": 204,
+      "kept": 207,
       "merged": 1,
       "quarantined": 5,
-      "represented": 205,
-      "source": 210
+      "represented": 208,
+      "source": 213
     },
     "弹窗": {
-      "kept": 95,
-      "represented": 95,
-      "source": 95
+      "kept": 96,
+      "represented": 96,
+      "source": 96
     },
     "横幅": {
-      "kept": 76,
-      "represented": 76,
-      "source": 76
+      "kept": 77,
+      "represented": 77,
+      "source": 77
     },
     "正文/头部替换": {
       "kept": 28,
@@ -3664,10 +3674,10 @@
       "source": 28
     },
     "脚本处理": {
-      "kept": 213,
+      "kept": 234,
       "quarantined": 3,
-      "represented": 213,
-      "source": 216
+      "represented": 234,
+      "source": 237
     }
   },
   "note": "represented 包含去重/合并后仍可追溯的规则；数量是静态规则覆盖，不是广告成功率。特征由注释和匹配式推断，可重叠。"
