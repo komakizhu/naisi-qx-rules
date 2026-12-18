@@ -5,8 +5,8 @@
 ## 来源与复现
 
 - 原版仓库：[fmz200/wool_scripts](https://github.com/fmz200/wool_scripts)。
-- 固定输入 commit：`ba0c19e22f5217f010d1e75f15ba74b95970f8ed`；日期 `2026-12-12T15:41:30Z`。
-- 规则地址：[QuantumultX/rewrite/rewrite.snippet](https://raw.githubusercontent.com/fmz200/wool_scripts/ba0c19e22f5217f010d1e75f15ba74b95970f8ed/QuantumultX/rewrite/rewrite.snippet)。
+- 固定输入 commit：`6a237924a2172046527cdd7cc5585bfe7e38fb92`；日期 `2026-12-17T06:24:20Z`。
+- 规则地址：[QuantumultX/rewrite/rewrite.snippet](https://raw.githubusercontent.com/fmz200/wool_scripts/6a237924a2172046527cdd7cc5585bfe7e38fb92/QuantumultX/rewrite/rewrite.snippet)。
 - 输入 SHA-256：`a04a608f49062863ced05e06c592d3283fcd216c8da85693f011448a16ac184f`。完整原始字节保存在 [upstream/naisi-original.snippet](upstream/naisi-original.snippet)。
 - 转换器固定从上述官方路径拉取；不读取 clean、compatible、v2 或其他历史修正版。
 - 每个物理行见 [source-ledger.json](source-ledger.json)；每条规则的原文、App、状态、修复、出处见 [rule-inventory.json](rule-inventory.json)。
