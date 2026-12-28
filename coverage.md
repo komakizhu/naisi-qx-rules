@@ -131,7 +131,7 @@ represented 包含去重/合并后仍可追溯的规则；数量是静态规则�
 | X(Twitter)网页版去广告 | 1 | 1 | 1 | 0 |
 | YY直播平台 | 1 | 1 | 1 | 0 |
 | Yahoo | 42 | 42 | 42 | 0 |
-| YouTube | 2 | 2 | 2 | 0 |
+| Youtube (Music) Enhance | 2 | 2 | 2 | 0 |
 | ZAKER新闻 | 3 | 3 | 3 | 0 |
 | bshare | 2 | 2 | 2 | 0 |
 | clicli | 1 | 1 | 1 | 0 |

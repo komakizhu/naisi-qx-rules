@@ -75,7 +75,7 @@
     "app": "上游未标注",
     "kind": "comment",
     "line": 13,
-    "raw": "#!date=2026-12-12 23:23:36"
+    "raw": "#!date=2026-12-27 17:03:56"
   },
   {
     "app": "上游未标注",
@@ -47355,45 +47355,45 @@
     "raw": ""
   },
   {
-    "app": "YouTube",
+    "app": "Youtube (Music) Enhance",
     "kind": "comment",
     "line": 7188,
-    "raw": "# > YouTube"
+    "raw": "# > Youtube (Music) Enhance"
   },
   {
-    "app": "YouTube",
+    "app": "Youtube (Music) Enhance",
     "kind": "comment",
     "line": 7189,
     "raw": "# hostname = rr*.googlevideo.com, youtubei.googleapis.com"
   },
   {
-    "app": "YouTube",
+    "app": "Youtube (Music) Enhance",
     "kind": "comment",
     "line": 7190,
     "raw": "# 响应体"
   },
   {
-    "app": "YouTube",
+    "app": "Youtube (Music) Enhance",
     "kind": "rewrite",
     "line": 7191,
     "raw": "^https:\\/\\/youtubei\\.googleapis\\.com\\/youtubei\\/v1\\/(browse|next|player|search|reel\\/reel_watch_sequence|guide|account\\/get_setting|get_watch) url script-response-body https://raw.githubusercontent.com/Maasea/sgmodule/refs/heads/master/Script/Youtube/youtube.response.js",
     "rule_line": 7191
   },
   {
-    "app": "YouTube",
+    "app": "Youtube (Music) Enhance",
     "kind": "comment",
     "line": 7192,
     "raw": "# 播放页广告"
   },
   {
-    "app": "YouTube",
+    "app": "Youtube (Music) Enhance",
     "kind": "rewrite",
     "line": 7193,
     "raw": "^https:\\/\\/rr[\\w-]+\\.googlevideo\\.com\\/initplayback\\? url reject-dict",
     "rule_line": 7193
   },
   {
-    "app": "YouTube",
+    "app": "Youtube (Music) Enhance",
     "kind": "blank",
     "line": 7194,
     "raw": ""

@@ -135174,10 +135174,10 @@
   {
     "action": "script-response-body",
     "alternative": "",
-    "app": "YouTube",
+    "app": "Youtube (Music) Enhance",
     "argument": "https://raw.githubusercontent.com/Maasea/sgmodule/refs/heads/master/Script/Youtube/youtube.response.js",
     "context": [
-      "# > YouTube",
+      "# > Youtube (Music) Enhance",
       "# hostname = rr*.googlevideo.com, youtubei.googleapis.com",
       "# 响应体"
     ],
@@ -135210,7 +135210,7 @@
   {
     "action": "reject-dict",
     "alternative": "",
-    "app": "YouTube",
+    "app": "Youtube (Music) Enhance",
     "argument": "",
     "context": [
       "# 播放页广告"

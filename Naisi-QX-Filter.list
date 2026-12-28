@@ -15,7 +15,7 @@
 # 上游元数据 #!system = iOS, iPadOS
 # 上游元数据 #!system_version = 
 # 上游元数据 #!loon_version = 
-# 上游元数据 #!date=2026-12-12 23:23:36
+# 上游元数据 #!date=2026-12-27 17:03:56
 # 上游元数据 #!remark=下方的所有规则都标注了对应的hostname，可能存在错误或者遗漏，欢迎反馈。对于无法/可选MITM的hostname都特别做了“如开启可自行添加主机名”提示，如果提示后面没有标注主机名则包含所有主机名，否则只包含提示语后面的主机名。
 #############################################
 # "reject"        策略返回 HTTP 状态码 404,不附带任何额外内容
@@ -8199,7 +8199,7 @@ host, ads.yahoo.com, reject
 # 来源 L7184 | Yahoo
 host, ads.yahoo.de, reject
 
-# > YouTube
+# > Youtube (Music) Enhance
 # hostname = rr*.googlevideo.com, youtubei.googleapis.com
 # 响应体
 # 播放页广告

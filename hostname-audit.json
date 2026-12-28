@@ -25407,7 +25407,7 @@
       "status": "mapped"
     },
     {
-      "app": "YouTube",
+      "app": "Youtube (Music) Enhance",
       "hosts": [
         "youtubei.googleapis.com"
       ],
@@ -25416,7 +25416,7 @@
       "status": "mapped"
     },
     {
-      "app": "YouTube",
+      "app": "Youtube (Music) Enhance",
       "hosts": [
         "rr*.googlevideo.com"
       ],
