@@ -5,8 +5,8 @@
 ## 来源与复现
 
 - 原版仓库：[fmz200/wool_scripts](https://github.com/fmz200/wool_scripts)。
-- 固定输入 commit：`d9154b4564681bb5de175adf5b9b87dcb18362fe`；日期 `2026-12-27T09:11:32Z`。
-- 规则地址：[QuantumultX/rewrite/rewrite.snippet](https://raw.githubusercontent.com/fmz200/wool_scripts/d9154b4564681bb5de175adf5b9b87dcb18362fe/QuantumultX/rewrite/rewrite.snippet)。
+- 固定输入 commit：`20ffaf000b6b452db93423a4ae25b9aea929d5d5`；日期 `2026-12-30T09:51:15Z`。
+- 规则地址：[QuantumultX/rewrite/rewrite.snippet](https://raw.githubusercontent.com/fmz200/wool_scripts/20ffaf000b6b452db93423a4ae25b9aea929d5d5/QuantumultX/rewrite/rewrite.snippet)。
 - 输入 SHA-256：`fa8da6e496e6cf3dafafa0291b5f361d9720a7c409362c76d7ead2f155c12549`。完整原始字节保存在 [upstream/naisi-original.snippet](upstream/naisi-original.snippet)。
 - 转换器固定从上述官方路径拉取；不读取 clean、compatible、v2 或其他历史修正版。
 - 每个物理行见 [source-ledger.json](source-ledger.json)；每条规则的原文、App、状态、修复、出处见 [rule-inventory.json](rule-inventory.json)。
@@ -741,7 +741,7 @@ host-suffix, -normal-lq.zijieapi.com, reject
 | [173] | [https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/555Ad.js](https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/555Ad.js) | 通过 | 360 |  |
 | [4130, 4131, 4132, 4134, 4136, 4138] | [https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PupuSplashAds.js](https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/PupuSplashAds.js) | 通过 | 1799 |  |
 | [4341] | [https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/QuDa.js](https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/QuDa.js) | 通过 | 267 |  |
-| [6703] | [https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/X/X_ads.js](https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/X/X_ads.js) | 通过 | 15446 | 内部网络 |
+| [6703] | [https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/X/X_ads.js](https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/X/X_ads.js) | 通过 | 16385 | 内部网络 |
 | [391, 392] | [https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/adrive/adrive.js](https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/adrive/adrive.js) | 通过 | 1105 |  |
 | [830] | [https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/baidumap.js](https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/baidumap.js) | 通过 | 80326 | 动态代码、内部网络 |
 | [1095] | [https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/blued.js](https://raw.githubusercontent.com/fmz200/wool_scripts/main/Scripts/blued.js) | 通过 | 246 |  |
